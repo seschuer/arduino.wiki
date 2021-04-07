@@ -1,5 +1,9 @@
-Welcome to the arduino wiki!
+# Einkaufsliste
 
-Einkaufsliste
-
-* Mikrokontroller
+* Mikrokontroller (Arduino?)
+* Steckbrett
+* Kabeln
+* Wiederstände
+* Sensoren:...
+* LEDs?
+* Display?
